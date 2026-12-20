@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 356" width="960" height="356" font-family="'Microsoft YaHei UI','PingFang SC','Segoe UI',sans-serif">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#172033"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="paneA" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+    <linearGradient id="paneB" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#4F46E5"/>
+    </linearGradient>
+    <linearGradient id="paneC" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="paneD" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E2E8F0"/>
+      <stop offset="100%" stop-color="#94A3B8"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect x="0" y="0" width="960" height="356" rx="16" fill="#0B1120" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="28" y="34" fill="#F8FAFC" font-size="15" font-weight="700">内置 5 种一键布局（也可按 Alt + A 连按循环切换）</text>
+
+  <!-- Card 1: 50:50 -->
+  <g transform="translate(28, 52)">
+    <rect x="0" y="0" width="168" height="126" rx="12" fill="url(#cardBg)" stroke="#334155"/>
+    <rect x="14" y="14" width="67" height="76" rx="5" fill="url(#paneA)" fill-opacity="0.88"/>
+    <rect x="87" y="14" width="67" height="76" rx="5" fill="url(#paneB)" fill-opacity="0.82"/>
+    <text x="84" y="109" fill="#E2E8F0" font-size="12" font-weight="600" text-anchor="middle">左右 50:50</text>
+  </g>
+
+  <!-- Card 2: 67:33 -->
+  <g transform="translate(212, 52)">
+    <rect x="0" y="0" width="168" height="126" rx="12" fill="url(#cardBg)" stroke="#334155"/>
+    <rect x="14" y="14" width="91" height="76" rx="5" fill="url(#paneA)" fill-opacity="0.88"/>
+    <rect x="111" y="14" width="43" height="76" rx="5" fill="url(#paneB)" fill-opacity="0.82"/>
+    <text x="84" y="109" fill="#E2E8F0" font-size="12" font-weight="600" text-anchor="middle">主副 67:33</text>
+  </g>
+
+  <!-- Card 3: Left Main Right Two -->
+  <g transform="translate(396, 52)">
+    <rect x="0" y="0" width="168" height="126" rx="12" fill="url(#cardBg)" stroke="#334155"/>
+    <rect x="14" y="14" width="80" height="76" rx="5" fill="url(#paneA)" fill-opacity="0.88"/>
+    <rect x="100" y="14" width="54" height="35" rx="5" fill="url(#paneD)" fill-opacity="0.9"/>
+    <rect x="100" y="55" width="54" height="35" rx="5" fill="url(#paneB)" fill-opacity="0.82"/>
+    <text x="84" y="109" fill="#E2E8F0" font-size="12" font-weight="600" text-anchor="middle">左大右双</text>
+  </g>
+
+  <!-- Card 4: 2x2 Grid -->
+  <g transform="translate(580, 52)">
+    <rect x="0" y="0" width="168" height="126" rx="12" fill="url(#cardBg)" stroke="#334155"/>
+    <rect x="14" y="14" width="67" height="35" rx="5" fill="url(#paneA)" fill-opacity="0.88"/>
+    <rect x="87" y="14" width="67" height="35" rx="5" fill="url(#paneD)" fill-opacity="0.9"/>
+    <rect x="14" y="55" width="67" height="35" rx="5" fill="url(#paneC)" fill-opacity="0.82"/>
+    <rect x="87" y="55" width="67" height="35" rx="5" fill="url(#paneB)" fill-opacity="0.82"/>
+    <text x="84" y="109" fill="#E2E8F0" font-size="12" font-weight="600" text-anchor="middle">四宫格 2×2</text>
+  </g>
+
+  <!-- Card 5: Three Columns -->
+  <g transform="translate(764, 52)">
+    <rect x="0" y="0" width="168" height="126" rx="12" fill="url(#cardBg)" stroke="#334155"/>
+    <rect x="14" y="14" width="42" height="76" rx="5" fill="url(#paneA)" fill-opacity="0.88"/>
+    <rect x="62" y="14" width="44" height="76" rx="5" fill="url(#paneC)" fill-opacity="0.82"/>
+    <rect x="112" y="14" width="42" height="76" rx="5" fill="url(#paneB)" fill-opacity="0.82"/>
+    <text x="84" y="109" fill="#E2E8F0" font-size="12" font-weight="600" text-anchor="middle">三等分</text>
+  </g>
+
+  <!-- Bottom Row: Signature Features -->
+  <!-- Feature 1: Divider Shift -->
+  <g transform="translate(28, 202)">
+    <rect x="0" y="0" width="442" height="128" rx="12" fill="url(#cardBg)" stroke="#334155"/>
+    <text x="20" y="28" fill="#7DD3FC" font-size="13.5" font-weight="700">分界线联动微调（◀ 调窄 / 调宽 ▶ 5%）</text>
+    <text x="20" y="48" fill="#94A3B8" font-size="11.5">自动识别贴在一起的左右窗口，一边变宽、另一边同步变窄，始终无缝对齐</text>
+    <!-- Mini Visual -->
+    <rect x="20" y="64" width="220" height="44" rx="6" fill="#0EA5E9" fill-opacity="0.32" stroke="#38BDF8" stroke-width="1.2"/>
+    <text x="130" y="90" fill="#E0F2FE" font-size="11.5" text-anchor="middle">左侧窗口 +5%</text>
+    <line x1="248" y1="60" x2="248" y2="112" stroke="#F8FAFC" stroke-width="2" stroke-dasharray="3,2"/>
+    <rect x="240" y="76" width="16" height="20" rx="4" fill="#38BDF8"/>
+    <text x="248" y="90" fill="#0F172A" font-size="9" font-weight="700" text-anchor="middle">⇄</text>
+    <rect x="256" y="64" width="164" height="44" rx="6" fill="#6366F1" fill-opacity="0.3" stroke="#818CF8" stroke-width="1.2"/>
+    <text x="338" y="90" fill="#E0E7FF" font-size="11.5" text-anchor="middle">右侧窗口 -5%</text>
+  </g>
+
+  <!-- Feature 2: Layout Snapshots & Undo -->
+  <g transform="translate(490, 202)">
+    <rect x="0" y="0" width="442" height="128" rx="12" fill="url(#cardBg)" stroke="#334155"/>
+    <text x="20" y="28" fill="#6EE7B7" font-size="13.5" font-weight="700">布局快照一键还原 + 20 步撤回栈</text>
+    <text x="20" y="48" fill="#94A3B8" font-size="11.5">把顺手的桌面摆法存成「写论文 / 写代码」，拖乱了点一下瞬间全部归位</text>
+    <!-- Mini Snapshot Chips -->
+    <rect x="20" y="68" width="128" height="36" rx="8" fill="#059669" fill-opacity="0.24" stroke="#34D399"/>
+    <text x="84" y="90" fill="#D1FAE5" font-size="11.5" text-anchor="middle" font-weight="600">写论文（3 窗）</text>
+
+    <rect x="160" y="68" width="128" height="36" rx="8" fill="#0284C7" fill-opacity="0.24" stroke="#38BDF8"/>
+    <text x="224" y="90" fill="#E0F2FE" font-size="11.5" text-anchor="middle" font-weight="600">写代码（4 窗）</text>
+
+    <rect x="300" y="68" width="122" height="36" rx="8" fill="#334155" fill-opacity="0.6" stroke="#94A3B8" stroke-opacity="0.5"/>
+    <text x="361" y="90" fill="#E2E8F0" font-size="11.5" text-anchor="middle">↩ 一键撤回</text>
+  </g>
+</svg>

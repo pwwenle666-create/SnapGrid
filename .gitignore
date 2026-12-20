@@ -1,0 +1,24 @@
+# Compiled binaries (attach to GitHub Releases instead of committing)
+SnapGrid.exe
+*.exe
+*.dll
+*.pdb
+
+# Test & temporary files
+selftest_out.txt
+*.log
+*.tmp
+
+# IDE & editor files
+.vs/
+.vscode/
+.idea/
+bin/
+obj/
+*.user
+*.suo
+
+# OS generated files
+Thumbs.db
+desktop.ini
+.DS_Store
